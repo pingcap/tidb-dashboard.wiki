@@ -21,13 +21,13 @@
 
    ```shell
    # in PD repo:
-   go get github.com/pingcap-incubator/tidb-dashboard@<RELEASE_VERSION>
+   go get github.com/pingcap/tidb-dashboard@<RELEASE_VERSION>
    ```
 
    Example:
 
    ```shell
-   go get github.com/pingcap-incubator/tidb-dashboard@v2021.03.30.1
+   go get github.com/pingcap/tidb-dashboard@v2021.03.30.1
    ```
 
    Then, propose Pull Requests in PD.
