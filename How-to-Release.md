@@ -1,0 +1,33 @@
+1. From the latest release branch, create a new branch in your repository, using whatever name you like. Example:
+
+   ```shell
+   git fetch origin
+   git checkout -b release-20210330 origin/release
+   ```
+
+2. Cherry pick commits you want to carry in this release.
+
+3. Update the `release-version` file using current calendar date and commit.
+
+4. Push your branch.
+
+5. Open a Pull Request.
+
+6. Ask @breeswish to review and merge.
+
+7. The release tag and release artifacts will be created automatically.
+
+8. Normally, as a follow up, you will need to [update PD](https://github.com/tikv/pd/issues/3021) to use this new TiDB Dashboard release. You can update the TiDB Dashboard in PD by using:
+
+   ```shell
+   # in PD repo:
+   go get github.com/pingcap-incubator/tidb-dashboard@<RELEASE_VERSION>
+   ```
+
+   Example:
+
+   ```shell
+   go get github.com/pingcap-incubator/tidb-dashboard@v2021.03.30.1
+   ```
+
+   Then, propose Pull Requests in PD.
