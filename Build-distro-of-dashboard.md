@@ -11,8 +11,8 @@
 |- logo.svg            // Logo on the signin page
 ```
 
+distrobution.go
 ```go
-// distrobution.go
 // +build dashboard_distro
 
 package distro
