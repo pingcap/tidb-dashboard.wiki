@@ -24,3 +24,27 @@ var Resource = map[string]interface{}{
 	"pd":      "PD",
 }
 ```
+
+2. Replace distro resources
+```
+cd tidb-dashboard
+DISTRIBUTION_DIR=path/to/distro_resource scripts/replace_distro_resource.sh
+```
+
+3. Dev & Build
+Dev
+```
+# server
+DISTRO_BUILD_TAG=1 make server
+make run
+
+# ui
+cd ui
+DISTRO_BUILD_TAG=1 yarn start
+```
+
+Build
+```
+DISTRO_BUILD_TAG=1 make server
+DISTRO_BUILD_TAG=1 make ui
+```
