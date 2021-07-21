@@ -1,7 +1,3 @@
-
-
-## How to Build
-
 1. Prepare distro resources
 ```
 /distro_resource
@@ -32,6 +28,7 @@ DISTRIBUTION_DIR=path/to/distro_resource scripts/replace_distro_resource.sh
 ```
 
 3. Dev & Build
+
 Dev
 ```
 # server
