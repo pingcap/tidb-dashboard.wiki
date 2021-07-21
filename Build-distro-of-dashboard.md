@@ -37,6 +37,7 @@ make run
 
 # ui
 cd ui
+yarn
 DISTRO_BUILD_TAG=1 yarn start
 ```
 
