@@ -1,8 +1,9 @@
 1. Prepare distro resources
 ```
 /distro_resource
-|- distro_info.go     // All distribution texts
+|- distro_info.go      // Required. All distribution texts
 |- favicon.ico         // Browser tab icon
+|- landing.svg         // Landing pic on the signin page
 |- logo-icon-light.svg // Logo on the top of sidebar
 |- logo.svg            // Logo on the signin page
 ```
