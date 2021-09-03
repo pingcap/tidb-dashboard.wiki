@@ -8,10 +8,8 @@
 |- logo.svg            // Logo on the signin page
 ```
 
-distrobution.go
+distro_info.go
 ```go
-// +build dashboard_distro
-
 package distro
 
 var Resource = map[string]string{
