@@ -11,7 +11,7 @@
 
 4. Push your branch.
 
-5. Open a Pull Request.
+5. Open a pull request that merges to release branch.
 
 6. Ask @breeswish to review and merge.
 
