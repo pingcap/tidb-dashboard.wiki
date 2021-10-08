@@ -7,11 +7,11 @@
 
 2. Cherry pick commits you want to carry in this release.
 
-3. Update the `release-version` file using current calendar date and commit.
+3. Update the `release-version` file using current calendar date and commit, for example, 2021.03.30.1
 
 4. Push your branch.
 
-5. Open a pull request that merges to release branch.
+5. Open a pull request that merges to release branch, use title likes "Release v2021.03.30.1"
 
 6. Ask @breeswish to review and merge.
 
@@ -36,4 +36,4 @@
    go mod tidy
    ```
 
-   Then, propose Pull Requests in PD.
+   Then, commit the changes with `--signoff` option and propose Pull Requests in PD.
