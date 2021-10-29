@@ -1,0 +1,1 @@
+This page describes the release version relationship between TiDB Dashboard and [PD](https://github.com/tikv/pd).
