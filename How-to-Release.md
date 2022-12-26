@@ -5,7 +5,7 @@
    git checkout -b release-20210330 origin/release
    ```
 
-2. Cherry pick commits you want to carry in this release.
+2. Cherry pick commits you want to carry from the master branch in this release.
 
 3. Update the `release-version` file using the current calendar date and commit, for example, `2021.03.30.1`
 
