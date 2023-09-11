@@ -25,6 +25,8 @@
    go mod tidy
    make pd-server
    go mod tidy
+   cd tests/client
+   go mod tidy
    ```
 
    Example:
@@ -33,6 +35,8 @@
    go get -d github.com/pingcap/tidb-dashboard@v2021.03.30.1
    go mod tidy
    make pd-server
+   go mod tidy
+   cd tests/client
    go mod tidy
    ```
 
